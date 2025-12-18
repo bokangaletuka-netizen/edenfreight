@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eden Freight & Forwarding - Global Logistics Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade { animation: fadeIn 1s ease-out; }
+        .nav-scrolled { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .nav-scrolled a { color: #1f2937 !important; }
+    </style>
+</head>
+<body class="font-sans">
+    <nav id="nav" class="fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 py-5">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-2">
+                    <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                    </svg>
+                    <span class="text-2xl font-bold text-white">Eden Freight</span>
+                </div>
+                <div class="hidden md:flex gap-6 items-center">
+                    <a href="#home" class="text-white hover:text-blue-200">Home</a>
+                    <a href="#services" class="text-white hover:text-blue-200">Services</a>
+                    <a href="#about" class="text-white hover:text-blue-200">About</a>
+                    <a href="#contact" class="text-white hover:text-blue-200">Contact</a>
+                    <a href="#contact" class="bg-blue-600 px-6 py-2 rounded-lg hover:bg-blue-700 text-white">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-br from-blue-900 to-blue-600 relative">
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <div class="relative z-10 text-center px-4 animate-fade">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">Your Global Logistics Partner</h1>
+            <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">Professional freight forwarding and customs clearing services connecting your business to the world</p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="#services" class="bg-blue-600 px-8 py-4 rounded-lg text-white font-semibold hover:bg-blue-700">Our Services</a>
+                <a href="#contact" class="bg-white px-8 py-4 rounded-lg text-blue-600 font-semibold hover:bg-gray-100">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div><div class="text-4xl font-bold text-blue-600">500+</div><div class="text-gray-600">Shipments Monthly</div></div>
+            <div><div class="text-4xl font-bold text-blue-600">Lesotho</div><div class="text-gray-600">Countries Served</div></div>
+            <div><div class="text-4xl font-bold text-blue-600">99.8%</div><div class="text-gray-600">On-Time Delivery</div></div>
+            <div><div class="text-4xl font-bold text-blue-600">24/7</div><div class="text-gray-600">Customer Support</div></div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive logistics solutions tailored to your business needs</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-3">Ocean Freight</h3>
+                    <p class="text-gray-600">Cost-effective sea freight solutions for bulk shipments worldwide with FCL and LCL options.</p>
+                </div>
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                    </svg>
+                   
+                </div>
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-3">Customs Clearing</h3>
+                    <p class="text-gray-600">Expert customs brokerage ensuring smooth clearance with full compliance and documentation.</p>
+                </div>
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-3">International Trade</h3>
+                    <p class="text-gray-600">Complete international shipping including import/export documentation and trade compliance.</p>
+                </div>
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-3">Cargo Insurance</h3>
+                    <p class="text-gray-600">Comprehensive insurance coverage protecting your cargo throughout the shipping journey.</p>
+                </div>
+                <div class="p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all border">
+                    <svg class="h-12 w-12 text-blue-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-3">Shipping and Forwarding</h3>
+                    <p class="text-gray-600">Expedited shipping for urgent deliveries with priority handling and guaranteed times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">About Eden Freight & Forwarding</h2>
+                    <p class="text-lg text-gray-600 mb-4">Eden Frieght and forwading Co., (Pty) Ltd was established in 2014 and proudly owned by a Mosotho woman.We are very proud and take great pleasure
+					in intruducing ourselves as Customs Clearing, shipping and Forwarding Agents. We have expertise ourselves with a highly experienced workforce.</p>
+                    <p class="text-lg text-gray-600 mb-4">Our certified professionals ensure your cargo reaches its destination safely, on time, and within budget, We specialize in sea freight import and export cargo,
+					guaranteeing Customs clearence at a required time frame.</p>
+                    <p class="text-lg text-gray-600">From small parcels to large-scale shipments, we're your trusted partner in global logistics.</p>
+                </div>
+                <div class="bg-blue-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-bold mb-6">Why Choose Us?</h3>
+                    <div class="space-y-3">
+                        <div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>Experienced logistics professionals</span></div>
+                        <div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>Global network of partners</span></div>
+                        <div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>Competitive pricing</span></div>
+                        <div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>Real-time tracking</span></div>
+                        <div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>24/7 customer support</span></div>
+						<div class="flex gap-3"><div class="h-2 w-2 bg-blue-600 rounded-full mt-2"></div><span>We foster a culture of honesty and transparency</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Ready to streamline your logistics? Contact us today</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <svg class="h-6 w-6 text-blue-600 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            </svg>
+                            <div><h4 class="font-semibold mb-1">Address</h4><p class="text-gray-600">Cnr. Mohlomi & Makoanyane Rd, Industrial Area, Maseru, Lesotho</p></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <svg class="h-6 w-6 text-blue-600 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <div><h4 class="font-semibold mb-1">Phone</h4><p class="text-gray-600">+266 62855352</p></div>
+                        </div>
+                        <div class="flex gap-4">
+                            <svg class="h-6 w-6 text-blue-600 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <div><h4 class="font-semibold mb-1">Email</h4><p class="text-gray-600">edenfreight@gmail.com</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-6">Request a Quote</h3>
+                    <div class="space-y-4">
+                        <input type="text" placeholder="Full Name" class="w-full px-4 py-3 border rounded-lg">
+                        <input type="email" placeholder="Email" class="w-full px-4 py-3 border rounded-lg">
+                        <input type="tel" placeholder="Phone" class="w-full px-4 py-3 border rounded-lg">
+                        <select class="w-full px-4 py-3 border rounded-lg">
+                            <option>Ocean Freight</option>
+                           
+                            <option>Customs Clearing</option>
+                            <option>Other</option>
+                        </select>
+                        <textarea rows="4" placeholder="Your message..." class="w-full px-4 py-3 border rounded-lg"></textarea>
+                        <button class="w-full bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700">Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                        </svg>
+                        <span class="text-xl font-bold">Eden Freight</span>
+                    </div>
+                    <p class="text-gray-400">Your trusted partner in global logistics</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <a href="#home" class="block hover:text-white">Home</a>
+                        <a href="#services" class="block hover:text-white">Services</a>
+                        <a href="#about" class="block hover:text-white">About</a>
+                        <a href="#contact" class="block hover:text-white">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>Ocean Freight</p>
+                       
+                        <p>Customs Clearing</p>
+                        <p>Cargo Insurance</p>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>+266 62855352</p>
+                        <p>edenfreight@gmail.com</p>
+                        <p>Cnr.Mohlomi& Makoanyane Road
+						   Industrial Area, Maseru, Lesotho</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Eden Freight & Forwarding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
